@@ -15,8 +15,8 @@
   --color-pine-600: #3a6351;
 
   /* Sage: soft support */
-  --color-sage-100: #e8efeb;
-  --color-sage-200: #d3dfd8;
+  --color-sage-100: #deeae3;
+  --color-sage-200: #c9dbd0;
   --color-sage-300: #b3c7bc;
   --color-sage-400: #8fab9d;
 
@@ -26,7 +26,7 @@
   --color-cream-200: #ebe4d4;
 
   /* Clay: warm accent */
-  --color-clay-300: #d6d2c4;
+  --color-clay-300: #d6d2c4; /* Sandstone from the style guide */
   --color-clay-400: #d0cbb9;
   --color-clay-500: #beb7a1;
   --color-clay-600: #6f6a55; /* darker shade of the same tan, for text on light backgrounds */
