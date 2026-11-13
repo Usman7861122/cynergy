@@ -344,7 +344,7 @@ export default function Header({ transparentTop = false }: { transparentTop?: bo
         {/* Main row */}
         <div className="container-x flex h-[5.5rem] items-center justify-between gap-6 lg:h-28" onMouseLeave={leave}>
           <a href="/" aria-label="Cynergy Physical Therapy — home" className="shrink-0">
-            <img src={img.logoFull} alt="Cynergy Physical and Occupational Therapy" className="h-[4.5rem] w-auto lg:h-24" />
+            <img src={img.logoLockup} alt="Cynergy Physical and Occupational Therapy" className="h-14 w-auto sm:h-16 lg:h-[4.5rem]" />
           </a>
 
           <nav aria-label="Primary" className="hidden xl:block">
@@ -395,7 +395,7 @@ export default function Header({ transparentTop = false }: { transparentTop?: bo
         {mobile && (
           <motion.div role="dialog" aria-modal="true" aria-label="Menu" initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }} className="fixed inset-0 z-[60] overflow-y-auto bg-pine-950 text-white">
             <div className="container-x flex h-[5.5rem] items-center justify-between">
-              <img src={img.logoFullWhite} alt="Cynergy" className="h-[4.5rem] w-auto" />
+              <img src={img.logoLockupWhite} alt="Cynergy Physical and Occupational Therapy" className="h-14 w-auto sm:h-16" />
               <button type="button" onClick={() => setMobile(false)} aria-label="Close menu" className="flex h-11 w-11 items-center justify-center rounded-md border border-white/30">
                 <svg className="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
               </button>
