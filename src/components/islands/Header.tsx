@@ -344,7 +344,7 @@ export default function Header({ transparentTop = false }: { transparentTop?: bo
         {/* Main row */}
         <div className="container-x flex h-[5.5rem] items-center justify-between gap-6 lg:h-28" onMouseLeave={leave}>
           <a href="/" aria-label="Cynergy Physical Therapy — home" className="shrink-0">
-            <img src={img.logoFull} alt="Cynergy Physical Therapy. Heal well. Move well. Live well." className="h-[4.5rem] w-auto lg:h-24" />
+            <img src={img.logoFull} alt="Cynergy Physical and Occupational Therapy" className="h-[4.5rem] w-auto lg:h-24" />
           </a>
 
           <nav aria-label="Primary" className="hidden xl:block">

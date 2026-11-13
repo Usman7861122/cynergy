@@ -3,12 +3,12 @@
 const U = 'https://cynergypt.com/wp-content/uploads/';
 
 export const img = {
-  // Logos (transparent PNG): horizontal and full with tagline, white versions for dark backgrounds.
-  logoWhite: '/images/cynergy-logo-horizontal-light.png',
-  logoDark: '/images/cynergy-logo-horizontal.png',
-  // Exact brand colours (dark green + gold) for light backgrounds
-  logoFull: '/images/cynergy-logo.png',
-  logoFullWhite: '/images/cynergy-logo-header-light.png',
+  // Logos from the 2026 style guide (transparent PNG). Pick the version by background:
+  // 2color or green on light, white on dark. Change a path here to switch everywhere.
+  logoFull: '/images/cynergy-stacked-2color.png',
+  logoFullWhite: '/images/cynergy-stacked-white.png',
+  logoLockup: '/images/cynergy-lockup-2color.png',
+  logoLockupWhite: '/images/cynergy-lockup-white.png',
 
   // places & spaces
   wellnessDen: U + '2025/07/TWD-074-1536x1025.jpg.webp',

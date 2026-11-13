@@ -30,20 +30,14 @@ export default function HeroBadge({ className = 'hidden lg:block' }: { className
           </text>
         </motion.svg>
       </motion.div>
-      {/* Cream disc so the dark green and gold mark stays easy to see over photos and video */}
-      <motion.div
-        initial={{ opacity: 0, scale: 0.85 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 1.1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute left-1/2 top-1/2 aspect-square w-[64%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-cream-50 shadow-2xl shadow-black/30"
-      />
+      {/* Round Y badge from the style guide (forest black disc, white Y) */}
       <motion.img
-        src="/images/cynergy-mark.png"
+        src="/images/cynergy-badge.png"
         alt=""
         initial={{ opacity: 0, scale: 0.85 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.1, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
-        className="absolute left-1/2 top-1/2 w-[36%] -translate-x-1/2 -translate-y-1/2"
+        className="absolute left-1/2 top-1/2 w-[62%] -translate-x-1/2 -translate-y-1/2 rounded-full shadow-2xl shadow-black/40"
       />
       </motion.div>
     </div>

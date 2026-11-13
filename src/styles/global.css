@@ -8,11 +8,11 @@
   --font-sans: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
 
   /* Deep pine: main brand */
-  --color-pine-950: #0c1f1d;
-  --color-pine-900: #102825;
-  --color-pine-800: #1d3b36;
-  --color-pine-700: #2c524b;
-  --color-pine-600: #3b665e;
+  --color-pine-950: #0b1612;
+  --color-pine-900: #11211b;
+  --color-pine-800: #1c3229;
+  --color-pine-700: #2b4a3c;
+  --color-pine-600: #3a6351;
 
   /* Sage: soft support */
   --color-sage-100: #e8efeb;
@@ -26,11 +26,11 @@
   --color-cream-200: #ebe4d4;
 
   /* Clay: warm accent */
-  --color-clay-300: #ebcda6;
-  --color-clay-400: #cfa374;
-  --color-clay-500: #dfb88b;
-  --color-clay-600: #8f6a3c; /* darker shade of the same tan, for text on light backgrounds */
-  --color-clay-700: #6f522d;
+  --color-clay-300: #d6d2c4;
+  --color-clay-400: #aca58d;
+  --color-clay-500: #beb7a1;
+  --color-clay-600: #6f6a55; /* darker shade of the same tan, for text on light backgrounds */
+  --color-clay-700: #55513f;
 
   --color-ink: #1b2a27;
 
