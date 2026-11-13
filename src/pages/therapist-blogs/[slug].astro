@@ -29,7 +29,7 @@ const phoneLabel = loc ? loc.phone : '(212) 974-7252';
     image={post.image}
     imageAlt={post.imageAlt}
     crumbs={[{ label: 'Home', href: '/' }, { label: 'Media', href: '/media/' }, { label: 'Articles' }]}
-    primary={{ label: 'Book an appointment', href: '/appointment/' }}
+    primary={{ label: 'Book an appointment', href: 'https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL', external: true }}
     secondary={{ label: `Call ${phoneLabel}`, href: phoneHref }}
   />
 

@@ -69,7 +69,7 @@ const showBoth = !!(svc.causes && svc.approach);
     crumbs={loc
       ? [{ label: 'Home', href: '/' }, { label: parent.label, href: parent.href }, { label: svc.label, href: base }, { label: loc.name }]
       : [{ label: 'Home', href: '/' }, { label: parent.label, href: parent.href }, { label: svc.label }]}
-    primary={{ label: 'Book an appointment', href: '/appointment/' }}
+    primary={{ label: 'Book an appointment', href: 'https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL', external: true }}
     secondary={{ label: `Call ${phoneLabel}`, href: phoneHref }}
   />
 

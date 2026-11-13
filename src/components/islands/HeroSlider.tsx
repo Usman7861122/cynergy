@@ -116,7 +116,7 @@ export default function HeroSlider({ video }: { video?: HeroVideo }) {
         <div className="absolute inset-0 flex flex-col items-center justify-center gap-8 px-6 pb-20 pt-24 lg:hidden">
           <HeroBadge className="relative aspect-square w-60 shrink-0" />
           <div className="grid w-full max-w-sm grid-cols-2 gap-3">
-            <a href="/appointment/" className="btn btn-primary !px-3 text-center">Book an appointment</a>
+            <a href="https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL" target="_blank" rel="noopener noreferrer" className="btn btn-primary !px-3 text-center">Book an appointment</a>
             <a href="/services/" className="btn btn-outline-light !px-3 text-center">Explore our services</a>
           </div>
         </div>
@@ -168,7 +168,7 @@ export default function HeroSlider({ video }: { video?: HeroVideo }) {
                 variants={{ hidden: { opacity: 0, y: 18 }, show: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.7 } } }}
                 className="mt-9 hidden flex-wrap gap-3 lg:flex"
               >
-                <a href="/appointment/" className="btn btn-primary">Book an appointment</a>
+                <a href="https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL" target="_blank" rel="noopener noreferrer" className="btn btn-primary">Book an appointment</a>
                 <a href="/services/" className="btn btn-outline-light">Explore our services</a>
               </motion.div>
             </motion.div>

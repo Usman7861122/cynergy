@@ -37,7 +37,7 @@ const { eyebrow, title, text, image, imageAlt = '', crumbs, primary, secondary, 
       <h1 class="mt-4 text-4xl font-medium leading-[1.08] sm:text-5xl lg:text-6xl" data-reveal style="--d:120ms">{title}</h1>
       <p class="mt-6 max-w-xl text-lg text-white/80" data-reveal style="--d:180ms">{text}</p>
       <div class="mt-9 flex flex-wrap gap-3" data-reveal style="--d:240ms">
-        <a href={primary.href} class="btn btn-primary">{primary.label} <Arrow /></a>
+        <a href={primary.href} {...(/^https?:/.test(primary.href) ? { target: '_blank', rel: 'noopener noreferrer' } : {})} class="btn btn-primary">{primary.label} <Arrow /></a>
         {secondary && <a href={secondary.href} class="btn btn-outline-light">{secondary.label}</a>}
       </div>
     </div>

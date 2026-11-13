@@ -44,7 +44,7 @@ const cards = [
     image={bio.image}
     imageAlt={`${bio.name}, ${bio.title} at Cynergy`}
     crumbs={[{ label: 'Home', href: '/' }, { label: 'Providers', href: '/provider/' }, { label: bio.name }]}
-    primary={{ label: `Book with ${first}`, href: '/appointment/' }}
+    primary={{ label: `Book with ${first}`, href: 'https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL', external: true }}
     secondary={{ label: `Call ${home.phone}`, href: telHref(home) }}
   />
 
