@@ -159,7 +159,7 @@ export const utilityRight: Link[] = [
 // The three top buttons use the links from the live site.
 export const payBill: Link = { label: 'Pay Bill Online', href: '/pay-bill-online/' };
 
-export const newPatients: Link = { label: 'New Patients', href: 'https://scheduling.go.promptemr.com/onlineScheduling?w=1143&s=DL', external: true };
+export const newPatients: Link = { label: 'New Patients', href: '/appointment/' };
 
 export const socials = [
   { label: 'Facebook', href: 'https://www.facebook.com/Cynergy-Physical-Therapy-NYC-109463420552253' },

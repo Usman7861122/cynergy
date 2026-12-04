@@ -6,7 +6,6 @@ import SiteForm from '@components/islands/SiteForm';
 import CtaBand from '@components/sections/CtaBand.astro';
 import Arrow from '@components/ui/Arrow.astro';
 import { img } from '@/data/images';
-import { locations } from '@/data/locations';
 
 // Fields and options follow https://cynergypt.com/appointment/.
 const options = [
@@ -33,8 +32,8 @@ const options = [
   <section id="appointment-form" class="scroll-mt-24 py-20 lg:py-28">
     <div class="container-x grid gap-14 lg:grid-cols-12">
       <div class="lg:col-span-8">
-        <SectionHeading eyebrow="Appointment request" title="Tell us about you." text="Fields marked * are needed. Please do not share private medical details here." />
-        <div class="mt-10" data-reveal><SiteForm client:visible kind="appointment" locations={locations.map((l) => l.name)} /></div>
+        <SectionHeading eyebrow="Appointment request" title="Request an appointment." text="Fields marked * are needed. Please do not share private medical details here." />
+        <div class="mt-10" data-reveal><SiteForm client:visible kind="appointment" /></div>
       </div>
       <aside class="space-y-5 lg:col-span-4">
         {options.map((o, i) => (
