@@ -3,12 +3,13 @@ import SectionHeading from '@components/ui/SectionHeading.astro';
 import Arrow from '@components/ui/Arrow.astro';
 import { img } from '@/data/images';
 
+// zoom: true crops in a little (almost the hover zoom) so the ADPT sign at the top of the photo is less visible.
 const services = [
   { title: 'Physical Therapy for Musicians', href: '/therapy-for-musicians/', image: img.musicians, excerpt: 'Care for the hands, shoulders and back of players and singers, so you can keep making music.' },
   { title: 'Pilates', href: '/pilates/', image: img.pilatesStudio, excerpt: 'Reformer sessions led by therapists to build core strength, control and balance.' },
   { title: 'Pre and Postnatal Physical Therapy', href: '/pre-and-postnatal-physical-therapy/', image: img.prenatal, excerpt: 'Gentle, guided support for your body before and after birth.' },
-  { title: 'Sports Medicine', href: '/sports-physical-therapy/', image: img.sportsMedicine, excerpt: 'Injury care and return-to-play plans for athletes of all levels.' },
-  { title: 'Sports Performance Training', href: '/sports-performance-training/', image: img.sportsPerformance, excerpt: 'Strength and movement training for athletes, adults and youth.' },
+  { title: 'Sports Medicine', zoom: true, href: '/sports-physical-therapy/', image: img.sportsMedicine, excerpt: 'Injury care and return-to-play plans for athletes of all levels.' },
+  { title: 'Sports Performance Training', zoom: true, href: '/sports-performance-training/', image: img.sportsPerformance, excerpt: 'Strength and movement training for athletes, adults and youth.' },
   { title: 'Pelvic Floor Therapy', href: '/what-we-treat/pelvic-floor-health/', image: img.pelvic, excerpt: 'Private, one on one care for pelvic pain, leaks and digestive health.' },
 ];
 ---
@@ -21,7 +22,7 @@ const services = [
       {services.map((s, n) => (
         <li data-reveal style={`--d:${(n % 3) * 90}ms`}>
           <a href={s.href} class="group relative block aspect-[4/5] overflow-hidden rounded-2xl bg-sage-200">
-            <img src={s.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class="absolute inset-0 h-full w-full object-cover transition duration-[900ms] ease-out group-hover:scale-110 group-focus-visible:scale-110" />
+            <img src={s.image} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" class:list={['absolute inset-0 h-full w-full object-cover transition duration-[900ms] ease-out group-hover:scale-110 group-focus-visible:scale-110', s.zoom && 'origin-bottom scale-[1.08]']} />
             <div class="absolute inset-0 bg-gradient-to-t from-pine-950/85 via-pine-950/10 to-transparent"></div>
             <div class="absolute inset-0 bg-pine-950/70 opacity-0 transition duration-500 group-hover:opacity-100 group-focus-visible:opacity-100 [@media(hover:none)]:opacity-100"></div>
             <div class="absolute inset-x-0 bottom-0 p-6 text-white sm:p-7">
