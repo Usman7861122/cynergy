@@ -40,7 +40,7 @@ export const img = {
   sportsMedicine: U + '2025/09/Screenshot-2025-09-29-at-10.26.56-AM.png',
   sportsPerformance: U + '2025/11/IMG_8523-1536x2048.jpeg-e1762266297710.avif',
   sportsRecovery: U + '2025/09/Screenshot-2025-09-29-at-10.26.48-AM.png',
-  pelvic: U + '2025/07/2147861529-1.jpg',
+  pelvic: U + '2025/10/fc8cc3d0-1420-44dd-b944-7b04200825d1.jpg',
   stock2: U + '2025/07/2149611199-1.jpg',
 
   // what we treat
