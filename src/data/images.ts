@@ -15,6 +15,7 @@ export const img = {
   pilatesStudio: U + '2025/07/TWD-057-1024x683-1.jpg.avif',
   cobbleHill: U + '2025/07/Cobble-Hill-01-scaled.jpg-scaled.webp',
   sports: U + '2025/08/sports.jpg',
+  footAnkle: U + '2025/09/shutterstock_2624256823.jpg',
   wide: U + '2025/07/shutterstock_267218051-1536x952.jpg.avif',
 
   // New York skyline at dusk — photo by Arnaud Mariat on Unsplash

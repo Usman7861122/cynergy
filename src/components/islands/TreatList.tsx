@@ -9,7 +9,7 @@ const items = [
   { label: 'Upper Extremity', href: '/injuries/upper-extremity-conditions/', image: img.musicians, text: 'Hand and arm therapy for wrist, elbow and finger problems.' },
   { label: 'Hip', href: '/what-we-treat/hip-pain/', image: img.stock2, text: 'Ease hip pain and get back to walking, running and climbing stairs.' },
   { label: 'Knee', href: '/what-we-treat/knee-pain/', image: img.sportsRecovery, text: 'Rebuild strength and stability after an injury, surgery or arthritis.' },
-  { label: 'Foot & Ankle', href: '/what-we-treat/foot-ankle-pain/', image: img.sports, text: 'Care for sprains, heel pain and balance, from the ground up.' },
+  { label: 'Foot & Ankle', href: '/what-we-treat/foot-ankle-pain/', image: img.footAnkle, text: 'Care for sprains, heel pain and balance, from the ground up.' },
   { label: 'Neurological Impairments', href: '/what-we-treat/neurological-impairments/', image: img.neuro, text: 'Therapy to improve movement, balance and daily function.' },
   { label: 'Pelvic Floor Health', href: '/what-we-treat/pelvic-floor-health/', image: img.pelvic, text: 'Private, one on one care for pelvic pain, leaks and core support.' },
   { label: 'TMJ/TMD', href: '/what-we-treat/temporomandibular-disorder/', image: img.portrait, text: 'Relief for jaw pain, clicking and tension headaches.' },
