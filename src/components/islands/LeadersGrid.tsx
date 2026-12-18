@@ -15,7 +15,7 @@ export default function LeadersGrid() {
   const reduce = useReducedMotion();
   const [filter, setFilter] = useState<Filter>('all');
 
-  const list = leaders.filter((p) =>
+  const list = leaders.filter((p) => p.name !== 'Alvin Dike').filter((p) =>
     filter === 'all' ? true : filter === 'clinical' ? isClinical(p.role) : !isClinical(p.role)
   );
 
