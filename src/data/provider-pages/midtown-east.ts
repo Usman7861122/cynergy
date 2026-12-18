@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const midtownEast: ProviderBio[] = [
   {
     slug: 'jessica-zaeri', name: 'Jessica Zaeri', credentials: 'PT, DPT', title: 'Clinical Director', locationId: 'midtown-east',
-    image: U + '2025/10/Jessica-Zaeri.jpeg-e1760120311987.avif',
+    image: '/images/site/2025/10/Jessica-Zaeri.jpeg-e1760120311987.avif',
     intro: 'Jessica leads our Midtown East clinic. A former gymnast and swimmer, she treats runners and active people and focuses on preventing injuries.',
     story: [
       'Jessica studied exercise science as an undergraduate and then earned her doctorate in physical therapy. Her early years in competitive gymnastics and swimming sparked her interest in orthopedics and sports physical therapy.',
@@ -20,7 +20,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'melissa-lam', name: 'Melissa Lam', credentials: 'PT, DPT, SFMA', title: 'Regional Director, Midtown East', locationId: 'midtown-east',
-    image: U + '2025/07/Melissa-Lam.jpeg.avif',
+    image: '/images/site/2025/07/Melissa-Lam.jpeg.avif',
     intro: 'Melissa treats orthopedic injuries and brings her background in music to care for musicians, singers and dancers.',
     story: [
       'Melissa is a New York State licensed physical therapist who treats orthopedic musculoskeletal injuries. She takes a whole-person approach: she treats the symptoms of a diagnosis and also looks for the cause, to help prevent future problems.',
@@ -35,7 +35,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'christine-m-rodriguez', name: 'Christine M. Rodriguez', credentials: 'MS, OTR/L, CHT, CLT-UE', title: 'Regional Director, Upper Extremity', locationId: 'midtown-east',
-    image: U + '2025/07/Christine-M.-Rodriguez.avif',
+    image: '/images/site/2025/07/Christine-M.-Rodriguez.avif',
     intro: 'Christine is a certified hand therapist and co-founder of Cynergy Upper Extremity. She helps patients do their work and daily tasks independently and without pain.',
     story: [
       'Christine is a New York State licensed occupational therapist. Her interest in music and the arts, and in how complex the upper extremity is, drew her to occupational therapy. She brings creativity, commitment and an upbeat attitude to every patient, and favors activities that matter to the person doing them.',
@@ -51,7 +51,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'gabrielle-schneider', name: 'Gabrielle Schneider', credentials: 'PT, DPT, FRCms, SFMA, ART', title: 'Physical Therapist', locationId: 'midtown-east',
-    image: U + '2025/07/Gabrielle-Schneider.avif',
+    image: '/images/site/2025/07/Gabrielle-Schneider.avif',
     intro: 'A former dancer and musical theater performer, Gabrielle treats orthopedic and vestibular conditions with a whole-person approach.',
     story: [
       'Gabrielle is a New York State licensed physical therapist who specializes in orthopedic and vestibular conditions. She has treated New Yorkers of all ages and backgrounds.',
@@ -66,7 +66,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'jeffrey-hudson', name: 'Jeffrey Hudson', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'midtown-east',
-    image: U + '2025/08/Jeffrey-H.-06.jpg',
+    image: '/images/site/2025/08/Jeffrey-H.-06.jpg',
     intro: 'Jeffrey combines exercise science, strength training and one on one care to build a recovery plan that fits you.',
     story: [
       'Jeffrey grew up in Brooklyn and first became interested in physical therapy at age 12, when he went to PT sessions with his mother.',
@@ -81,7 +81,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'samantha-levine', name: 'Samantha Levine', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'midtown-east',
-    image: U + '2026/03/Sam-Favorite--scaled-e1772825840888.jpg',
+    image: '/images/site/2026/03/Sam-Favorite--scaled-e1772825840888.jpg',
     intro: 'A former competitive dancer, Samantha works with dancers and active people to build strength, refine movement and return safely to what they love.',
     story: [
       'Samantha earned her Doctor of Physical Therapy from New York University after a B.S. in Exercise Science at Adelphi University. Her interest in dance medicine and performance rehab began when she was a competitive dancer.',
@@ -96,7 +96,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'isabelle-karman', name: 'Isabelle Karman', credentials: 'MS, OTR/L', title: 'Occupational Therapist', locationId: 'midtown-east',
-    image: U + '2025/10/IMG_3773-1-scaled.jpg-scaled.avif',
+    image: '/images/site/2025/10/IMG_3773-1-scaled.jpg-scaled.avif',
     intro: 'Isabelle is an occupational therapist who focuses on arm and hand rehabilitation after orthopedic injury and neurological conditions such as stroke.',
     story: [
       'Isabelle is a New York State licensed, board-certified occupational therapist. She focuses on upper extremity rehabilitation for orthopedic and neurological conditions, and has worked in outpatient and inpatient settings with adults and children. She aims to restore independence in daily life.',
@@ -111,7 +111,7 @@ export const midtownEast: ProviderBio[] = [
   },
   {
     slug: 'katherina-shen', name: 'Katherina Shen', credentials: 'MS, OTR/L', title: 'Occupational Therapist', locationId: 'midtown-east', alsoAt: ['chelsea'],
-    image: U + '2026/03/IMG_3999-2-scaled-e1774611044593.jpg',
+    image: '/images/site/2026/03/IMG_3999-2-scaled-e1774611044593.jpg',
     intro: 'Katherina is an occupational therapist who helps people rebuild the skills they need for daily life after hand and arm injuries. She sees patients in Chelsea and Midtown East.',
     story: [
       'Katherina earned her Master’s in Occupational Therapy from Stony Brook University, with a focus on upper extremity rehab for orthopedic conditions. She also holds a Bachelor’s in Psychology and graduated as her class valedictorian.',

@@ -5,13 +5,13 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const midtownWest: ProviderBio[] = [
   {
     slug: 'bridgit-shaefer', name: 'Bridgit Shaefer', credentials: 'PT, DPT', title: 'Clinical Director', locationId: 'midtown-west',
-    image: U + '2026/01/IMG_3793-1-scaled-e1775765968189.jpg',
+    image: '/images/site/2026/01/IMG_3793-1-scaled-e1775765968189.jpg',
     intro: 'Bridgit leads our Midtown West clinic on West 57th Street and guides the team that cares for every patient there.',
     story: [], education: [], certifications: [], focus: [], interests: [],
   },
   {
     slug: 'ben-wichman', name: 'Ben Wichman', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'midtown-west',
-    image: U + '2026/05/Ben-Wichman-e1778257332360.jpg',
+    image: '/images/site/2026/05/Ben-Wichman-e1778257332360.jpg',
     intro: 'Ben helps people recover from injury and get back to the activities they enjoy, with a background in outpatient orthopedics and inpatient rehab.',
     story: [
       'Ben earned a degree in Health and Exercise Science from Syracuse University in 2022. He then completed his Doctor of Physical Therapy at the University of St. Augustine for Health Sciences in Miami, with clinical rotations in South Florida in outpatient orthopedic clinics and inpatient rehabilitation.',
@@ -25,7 +25,7 @@ export const midtownWest: ProviderBio[] = [
   },
   {
     slug: 'efrat-marom', name: 'Efrat Marom', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'midtown-west',
-    image: U + '2026/04/IMG_4074-2-scaled-e1775765825569.jpg',
+    image: '/images/site/2026/04/IMG_4074-2-scaled-e1775765825569.jpg',
     intro: 'A former competitive swimmer, Efrat focuses on sports and orthopedic rehabilitation and builds each plan around your life and goals.',
     story: [
       'Efrat earned her Doctor of Physical Therapy from Baylor University. She grew up in Israel and moved to the United States as a student-athlete, balancing competitive swimming with school. She has swum since age five and has competed at national and international levels.',
@@ -39,7 +39,7 @@ export const midtownWest: ProviderBio[] = [
   },
   {
     slug: 'eric-velazquez', name: 'Eric Velazquez', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'midtown-west',
-    image: U + '2026/09/Erics-Headshot-scaled-e1789663850144.jpg',
+    image: '/images/site/2026/09/Erics-Headshot-scaled-e1789663850144.jpg',
     intro: 'Eric helps people move better, regain confidence and return to the activities they enjoy, with a focus on strength, running and climbing.',
     story: [
       'Eric is a physical therapist with a Doctor of Physical Therapy from Columbia University and a Certified Strength and Conditioning Specialist (CSCS) credential.',
@@ -54,7 +54,7 @@ export const midtownWest: ProviderBio[] = [
   },
   {
     slug: 'michaela-magpile', name: 'Michaela Magpile', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'midtown-west',
-    image: U + '2026/08/Screenshot-2026-08-31-at-10.18.08-AM.png',
+    image: '/images/site/2026/08/Screenshot-2026-08-31-at-10.18.08-AM.png',
     intro: 'Michaela is a physical therapist and dancer who focuses on patient-centered care, especially performing arts medicine, pelvic health and orthopedics.',
     story: [
       'Michaela grew up in San Diego. Her own experiences with scoliosis, hypermobility and dance injuries inspired her to become a physical therapist, and she still dances today.',
@@ -69,7 +69,7 @@ export const midtownWest: ProviderBio[] = [
   },
   {
     slug: 'zoe-kashin', name: 'Zoë Kashin', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'midtown-west',
-    image: U + '2026/01/s-blob-v1-IMAGE-F_wJFAXg_AI-e1768576441703.png',
+    image: '/images/site/2026/01/s-blob-v1-IMAGE-F_wJFAXg_AI-e1768576441703.png',
     intro: 'Zoë’s dance and music background shapes her care, and she loves helping people return to the activities they love.',
     story: [
       'Zoë grew up in Indianapolis and moved to the East Coast for school. She earned both her undergraduate and doctoral degrees at Boston University.',

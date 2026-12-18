@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/2025/07/';
+
 
 // Content comes from https://cynergypt.com/pilates/ (shortened and simplified).
 export const pilates: Service = {
@@ -12,10 +12,10 @@ export const pilates: Service = {
   heroTitle: 'Pilates in New York City.',
   seoTitle: 'Pilates in New York City',
   heroText: 'Pilates is a conditioning method that balances mobility and stability. At Cynergy, it works as a partner to physical therapy, with a focus on core strength, breathing, alignment, coordination and balance.',
-  image: U + 'TWD-clinicalpilates-1024x683-1.jpg.avif',
+  image: '/images/site/2025/07/TWD-clinicalpilates-1024x683-1.jpg.avif',
   imageAlt: 'Clinical Pilates at The Wellness Den',
-  overviewImage: U + 'TWD-057-1024x683-1.jpg.avif',
-  whyImage: U + 'TWD-136-1024x683-1.jpg.avif',
+  overviewImage: '/images/site/2025/07/TWD-057-1024x683-1.jpg.avif',
+  whyImage: '/images/site/2025/07/TWD-136-1024x683-1.jpg.avif',
   whyImageAlt: 'The Pilates studio at The Wellness Den',
   locationIds: ['midtown-east', 'midtown-west', 'wellness-den'],
   overview: { eyebrow: 'What is Pilates?', title: 'A safe way to build strength and control.', text: 'Whatever your age, size, fitness level or movement background, Pilates gives you a structured, safe experience with room to challenge yourself and progress.' },

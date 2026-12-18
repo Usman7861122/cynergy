@@ -9,7 +9,7 @@ export const adpt: LocationDetails = {
   heroTitle: 'ADPT by Cynergy.',
   heroText:
     'Our physical therapy and sports performance clinic. Work one on one with orthopedic and strength specialists in a 5,000-square-foot gym built to bridge rehab and performance training.',
-  heroImage: U + '2025/07/oksanadoesntplay-16-1536x1024.jpg.webp',
+  heroImage: '/images/site/2025/07/oksanadoesntplay-16-1536x1024.jpg.webp',
   heroImageAlt: 'An athlete training at ADPT by Cynergy',
   about: {
     eyebrow: 'About this clinic',
@@ -36,11 +36,11 @@ export const adpt: LocationDetails = {
     { title: 'Blood Flow Restriction', text: 'A training method that builds strength with lighter loads, often used after injury or surgery.' },
   ],
   team: [
-    { name: 'Alvin Dike', credentials: 'PT, DPT, OCS, CSCS', role: 'Clinical Director', image: U + '2025/07/Alvin-Dike.jpeg.avif', href: '/biography/alvin-dike/', bio: 'Leads the ADPT team with Michael Lazara and guides each athlete’s care.' },
-    { name: 'Michael Lazara', credentials: 'PT, DPT, CFSC, C-PS', role: 'Clinical Director', image: U + '2025/07/Michael-scaled-circle.jpg', href: '/biography/michael-lazara/' },
-    { name: 'Franceska Mia-Mona Règnier', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: U + '2025/07/Frans-headshot-circle.jpg', href: '/biography/franceska-mia-mona-regnier-pt-dpt/' },
-    { name: 'Jared Simpson', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2025/10/headshot-scaled.jpg-scaled.avif', href: '/biography/jared-simpson/' },
-    { name: 'Luciano Rua', credentials: 'PT, DPT, CSCS, ATC', role: 'Physical Therapist', image: U + '2025/07/Luca-Rua-circle.jpg', href: '/biography/luciano-rua/' },
+    { name: 'Alvin Dike', credentials: 'PT, DPT, OCS, CSCS', role: 'Clinical Director', image: '/images/site/2025/07/Alvin-Dike.jpeg.avif', href: '/biography/alvin-dike/', bio: 'Leads the ADPT team with Michael Lazara and guides each athlete’s care.' },
+    { name: 'Michael Lazara', credentials: 'PT, DPT, CFSC, C-PS', role: 'Clinical Director', image: '/images/site/2025/07/Michael-scaled-circle.jpg', href: '/biography/michael-lazara/' },
+    { name: 'Franceska Mia-Mona Règnier', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: '/images/site/2025/07/Frans-headshot-circle.jpg', href: '/biography/franceska-mia-mona-regnier-pt-dpt/' },
+    { name: 'Jared Simpson', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2025/10/headshot-scaled.jpg-scaled.avif', href: '/biography/jared-simpson/' },
+    { name: 'Luciano Rua', credentials: 'PT, DPT, CSCS, ATC', role: 'Physical Therapist', image: '/images/site/2025/07/Luca-Rua-circle.jpg', href: '/biography/luciano-rua/' },
   ],
   gallery: [14, 5, 4, 16, 11, 13].map((n) => ({ src: U + `2025/07/adpt-${String(n).padStart(2, '0')}-1030x687-1.jpg`, alt: 'Inside ADPT by Cynergy' })),
   faqs: [

@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/dance-medicine/ (shortened and simplified).
 export const danceMedicine: Service = {
@@ -15,7 +15,7 @@ export const danceMedicine: Service = {
   heroText: 'Dance medicine is a part of sports medicine made for dancers and performing artists. Our clinicians understand what dance asks of your body and help you get back to the studio and the stage.',
   image: '/images/sports/dance-medicine-1.jpg',
   imageAlt: 'A dancer working with a physical therapist',
-  overviewImage: U + '2025/12/image3.jpeg',
+  overviewImage: '/images/site/2025/12/image3.jpeg',
   whyImage: '/images/sports/dance-medicine-2.jpg',
   whyImageAlt: 'A former dancer, now a Cynergy therapist',
   overview: { eyebrow: 'Who can benefit', title: 'Care for dancers of every level.', text: 'Professional performers, people getting ready for a first show and dance students can all benefit. Every program is built around you, your style and your goals.' },

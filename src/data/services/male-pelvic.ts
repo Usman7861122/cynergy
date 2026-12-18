@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/male-pelvic-health-nyc/ (shortened and simplified).
 export const malePelvic: Service = {
@@ -13,9 +13,9 @@ export const malePelvic: Service = {
   heroTitle: 'Male pelvic floor therapy in New York City.',
   seoTitle: 'Male Pelvic Floor Therapy in New York City',
   heroText: 'Relief is possible. Recovery starts here. At Cynergy, our male pelvic health team treats pelvic pain, urinary issues and sexual dysfunction, which are often misunderstood and undertreated, to restore comfort, confidence and control.',
-  image: U + '2025/07/Male-Pelvic-Floor-Dysfunction-1024x683.jpg',
+  image: '/images/site/2025/07/Male-Pelvic-Floor-Dysfunction-1024x683.jpg',
   imageAlt: 'Male pelvic floor dysfunction',
-  overviewImage: U + '2025/10/pexels-mikhail-nilov-7530003-scaled.jpg',
+  overviewImage: '/images/site/2025/10/pexels-mikhail-nilov-7530003-scaled.jpg',
   whyImage: img.wellnessDen,
   whyImageAlt: 'The Wellness Den by Cynergy',
   locationIds: ['midtown-west', 'chelsea', 'wellness-den'],

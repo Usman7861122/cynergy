@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/what-we-treat/foot-ankle-pain/ (shortened and simplified).
 export const footAnkle: Service = {
@@ -12,7 +12,7 @@ export const footAnkle: Service = {
   heroTitle: 'Foot and ankle physical therapy in New York City.',
   seoTitle: 'Foot and Ankle Physical Therapy in New York City',
   heroText: 'Foot and ankle pain can change how you walk, stand and move. At Cynergy, you get a personal plan and one on one care from therapists who focus on foot and ankle conditions, to help you move well again.',
-  image: U + '2025/09/shutterstock_2624256823.jpg',
+  image: '/images/site/2025/09/shutterstock_2624256823.jpg',
   imageAlt: 'Foot and ankle physical therapy',
   overviewImage: img.pilatesStudio,
   whyImage: img.cobbleHill,

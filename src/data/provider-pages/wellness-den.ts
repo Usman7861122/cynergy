@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const wellnessDen: ProviderBio[] = [
   {
     slug: 'laurence-agenor', name: 'Laurence Agénor', credentials: 'PT, DPT, CSCS', title: 'Clinical Director', locationId: 'wellness-den',
-    image: U + '2025/07/Laurence-Agenor-scaled.avif',
+    image: '/images/site/2025/07/Laurence-Agenor-scaled.avif',
     intro: 'Laurence leads The Wellness Den and designed its signature Pilates Reformer and Barre classes. She is also a dancer and dance teacher.',
     story: [
       'Laurence earned her Doctor of Physical Therapy from New York University. During PT school she also became a Certified Strength and Conditioning Specialist. She is listed as a dance specialist on Doctors for Dancers, an online network of health providers who serve the dance community.',
@@ -20,7 +20,7 @@ export const wellnessDen: ProviderBio[] = [
   },
   {
     slug: 'natalie-bravo', name: 'Natalie Bravo', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'wellness-den',
-    image: U + '2025/07/Natalie-Bravo.avif',
+    image: '/images/site/2025/07/Natalie-Bravo.avif',
     intro: 'Natalie is a bilingual (English and Spanish) physical therapist and Pilates instructor who promotes pelvic health awareness for all ages and genders.',
     story: [
       'Natalie is a bilingual Doctor of Physical Therapy who wants to widen access to physical therapy and improve how people experience rehab. She looks at both anatomy and physiology, to build plans that treat the mind and body together.',
@@ -35,7 +35,7 @@ export const wellnessDen: ProviderBio[] = [
   },
   {
     slug: 'sarah-shafir', name: 'Sarah Shafir', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'wellness-den',
-    image: U + '2026/01/00491C46-0636-4BD2-AB21-3CA01985AE26-1-scaled-e1768847244351.jpeg',
+    image: '/images/site/2026/01/00491C46-0636-4BD2-AB21-3CA01985AE26-1-scaled-e1768847244351.jpeg',
     intro: 'Sarah sees recovery through the mind-body connection, with a focus on strength, mobility and coordination. She speaks English, Russian and Hebrew.',
     story: [
       'Dr. Sarah Shafir believes that good rehab depends on understanding both how a person moves and the person themselves. Her care focuses on strength, mobility and coordination, so patients feel resilient and capable.',
@@ -49,7 +49,7 @@ export const wellnessDen: ProviderBio[] = [
   },
   {
     slug: 'nicole-felder', name: 'Nicole Felder', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'wellness-den',
-    image: U + '2026/04/Nicole-headshot.png',
+    image: '/images/site/2026/04/Nicole-headshot.png',
     intro: 'Nicole is a physical therapist and Pilates instructor who treats orthopedic and pelvic health conditions, including before and after pregnancy.',
     story: [
       'Nicole earned her Doctorate in Physical Therapy at Georgia State University. She was born in New York and grew up in Atlanta.',

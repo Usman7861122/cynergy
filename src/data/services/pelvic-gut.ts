@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/pelvic-floor-gut-health-nyc/ (shortened and simplified).
 export const pelvicGut: Service = {
@@ -12,10 +12,10 @@ export const pelvicGut: Service = {
   heroTitle: 'Pelvic floor therapy for bowel and gut health in New York City.',
   seoTitle: 'Pelvic Floor Therapy for Bowel and Gut Health in New York City',
   heroText: 'Constipation, bloating and trouble emptying your bowels can be linked to the pelvic floor. At Cynergy, our therapists look at the whole body to find the cause and restore muscle coordination.',
-  image: U + '2025/10/891cd628-6c2d-487d-95e8-1be43e04abb2.jpg',
+  image: '/images/site/2025/10/891cd628-6c2d-487d-95e8-1be43e04abb2.jpg',
   imageAlt: 'Pelvic floor health',
-  overviewImage: U + '2025/07/Pelvic-Floor-Connections.png',
-  whyImage: U + '2026/01/DSCF3135-scaled.jpeg',
+  overviewImage: '/images/site/2025/07/Pelvic-Floor-Connections.png',
+  whyImage: '/images/site/2026/01/DSCF3135-scaled.jpeg',
   whyImageAlt: 'A therapist guiding a quad and glute exercise on the Pilates reformer',
   locationIds: ['midtown-west', 'chelsea', 'wellness-den'],
   overview: { eyebrow: 'The pelvic floor’s role', title: 'A sling of muscles that does a lot.', text: 'The pelvic floor supports pelvic stability, the bladder, rectum and uterus, control of bowel movements, and sexual function. When these muscles are too tight, too weak or not working together, they can cause digestive problems.' },

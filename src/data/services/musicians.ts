@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/therapy-for-musicians/ (shortened and simplified).
 export const musicians: Service = {
@@ -13,9 +13,9 @@ export const musicians: Service = {
   heroTitle: 'Occupational and physical therapy for musicians in New York City.',
   seoTitle: 'Occupational and Physical Therapy for Musicians in New York City',
   heroText: 'Playing music asks a lot from your body. At Cynergy, our therapists build a plan around you, your instrument and your goals, to prevent repetitive stress and help you play better for longer.',
-  image: U + '2025/10/untitled-7402764-768x512.jpg',
+  image: '/images/site/2025/10/untitled-7402764-768x512.jpg',
   imageAlt: 'Hand therapy for musicians',
-  overviewImage: U + '2025/07/IMG_7326-scaled-1.jpg',
+  overviewImage: '/images/site/2025/07/IMG_7326-scaled-1.jpg',
   whyImage: img.musicians,
   whyImageAlt: 'A musician during a therapy session',
   overview: { eyebrow: 'Care for players', title: 'Therapists who understand how you play.', text: 'No two musicians move exactly the same way, even on the same instrument. We look at your movement while you play, and away from your instrument, to find the root cause.' },

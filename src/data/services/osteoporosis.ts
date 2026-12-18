@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/strength-training-for-osteoporosis/ (shortened and simplified).
 // The live page has no photo of its own. The hero uses the image from the "What We Offer" card.
@@ -14,7 +14,7 @@ export const osteoporosis: Service = {
   heroTitle: 'Osteoporosis strength training in New York City.',
   seoTitle: 'Osteoporosis Strength Training in New York City',
   heroText: 'Safe, effective bone health programs. At Cynergy, physical therapist-led strength training helps you build strength, improve posture and feel steadier, in a supportive setting.',
-  image: U + '2025/07/Osteoporosis-scaled.avif',
+  image: '/images/site/2025/07/Osteoporosis-scaled.avif',
   imageAlt: 'Strength training for osteoporosis',
   overviewImage: img.pilatesStudio,
   whyImage: img.cobbleHill,

@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const chelsea: ProviderBio[] = [
   {
     slug: 'shereen-tan', name: 'Shereen Tan', credentials: 'PT, CHT', title: 'Regional Director, Chelsea', locationId: 'chelsea',
-    image: U + '2025/07/Shereen-Tan.jpeg.avif',
+    image: '/images/site/2025/07/Shereen-Tan.jpeg.avif',
     intro: 'Shereen is a certified hand therapist who treats hand and arm injuries, before and after surgery, and makes custom splints for athletes, performers and active New Yorkers.',
     story: [
       'Shereen is a physical therapist licensed in New York and New Jersey, and a Certified Hand Therapist. Her work covers recovery after surgery, and non-surgical care for fractures, tendon and nerve injuries, and complex ligament reconstruction of the hand and arm.',
@@ -20,7 +20,7 @@ export const chelsea: ProviderBio[] = [
   },
   {
     slug: 'amira-murtazaeva', name: 'Amira Murtazaeva', credentials: 'PT, DPT, CFSC', title: 'Director of Mentorship', locationId: 'chelsea',
-    image: U + '2025/07/amira.jpg',
+    image: '/images/site/2025/07/amira.jpg',
     intro: 'Amira is a multilingual physical therapist who focuses on sports performance and orthopedic rehab, and she mentors college students and future physical therapists.',
     story: [
       'Amira works in New York City with a focus on sports performance, orthopedic rehabilitation and evidence-based care.',
@@ -35,7 +35,7 @@ export const chelsea: ProviderBio[] = [
   },
   {
     slug: 'estella-maritza-mejia-dpt', name: 'Estella Maritza Mejia', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'chelsea',
-    image: U + '2025/07/Estella-Maritza-Mejia-scaled.avif',
+    image: '/images/site/2025/07/Estella-Maritza-Mejia-scaled.avif',
     intro: 'Estella is a bilingual (English and Spanish) pelvic floor physical therapist with a special interest in hypermobility and connective tissue conditions.',
     story: [
       'Estella grew up in South Florida and speaks English and Spanish. She works to make her care open to many people. Her curiosity about the body and her love of art led her to physical therapy.',
@@ -50,7 +50,7 @@ export const chelsea: ProviderBio[] = [
   },
   {
     slug: 'kevin-yu', name: 'Kevin Yu', credentials: 'PT, DPT, BRM', title: 'Physical Therapist', locationId: 'chelsea',
-    image: U + '2025/07/Kevin-Yu.avif',
+    image: '/images/site/2025/07/Kevin-Yu.avif',
     intro: 'Kevin takes a whole-body approach to sports injuries, chronic pain and rehab after surgery, with a love of volleyball and dance.',
     story: [
       'Kevin was born in Brooklyn and raised on Staten Island. He earned his undergraduate degree in Psychology at Hunter College and his Doctorate in Physical Therapy at Long Island University in downtown Brooklyn. His interest in movement and healing, and his love of sports and dance, led him to physical therapy.',
@@ -65,7 +65,7 @@ export const chelsea: ProviderBio[] = [
   },
   {
     slug: 'jared-orwell', name: 'Jared Orwell', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'chelsea',
-    image: U + '2026/04/Jared-O-2-e1776446144278.jpg',
+    image: '/images/site/2026/04/Jared-O-2-e1776446144278.jpg',
     intro: 'Jared is a runner and former college baseball player who helps patients get back to the activities that matter to them.',
     story: [
       'Jared grew up in Pittsburgh and moved to the New York City area after earning his doctorate at Chatham University. He holds an undergraduate degree in Exercise Science from John Carroll University, where he played baseball. His clinical rotations covered outpatient orthopedics, outpatient neurology and inpatient rehabilitation.',
@@ -79,7 +79,7 @@ export const chelsea: ProviderBio[] = [
   },
   {
     slug: 'adeola-okediji', name: 'Adeola Okediji', credentials: 'PT, DPT, CHT', title: 'Physical Therapist', locationId: 'chelsea',
-    image: U + '2026/04/img12.jpg',
+    image: '/images/site/2026/04/img12.jpg',
     intro: 'Adeola is a certified hand therapist with over 20 years of practice, focused on arm and hand rehab for orthopedic, neurological and pediatric patients.',
     story: [
       'Adeola is a physical therapist and Certified Hand Therapist with more than 20 years of clinical practice. She is licensed in New York, New Jersey and California and focuses on upper extremity rehabilitation for orthopedic, neurological and pediatric patients.',

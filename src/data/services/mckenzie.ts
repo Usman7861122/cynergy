@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/mckenzie-method-mdt/ (shortened and simplified).
 // The live page has no main photo. The hero uses the image from the "What We Offer" card.
@@ -14,7 +14,7 @@ export const mckenzie: Service = {
   heroTitle: 'McKenzie Method (MDT) physical therapy in New York City.',
   seoTitle: 'McKenzie Method (MDT) Physical Therapy in New York City',
   heroText: 'The McKenzie Method, also called Mechanical Diagnosis and Therapy (MDT), is an exercise-based approach for muscle and joint problems. At Cynergy, a certified practitioner finds the cause of your pain and teaches you how to treat it.',
-  image: U + '2025/10/pexels-pixabay-209969-scaled.jpg',
+  image: '/images/site/2025/10/pexels-pixabay-209969-scaled.jpg',
   imageAlt: 'McKenzie Method physical therapy',
   overviewImage: img.pilatesStudio,
   whyImage: img.cobbleHill,

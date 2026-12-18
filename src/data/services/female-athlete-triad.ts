@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/female-athlete-triad-care/ (shortened and simplified).
 export const femaleAthleteTriad: Service = {
@@ -15,7 +15,7 @@ export const femaleAthleteTriad: Service = {
   heroText: 'The Female Athlete Triad affects active women and teen girls. Early screening matters, because untreated cases can lead to tiredness, stress fractures, hormone changes and long-term bone loss.',
   image: '/images/sports/female-athlete-triad-care-1.jpg',
   imageAlt: 'A female athlete during a screening',
-  overviewImage: U + '2025/07/triad-1.jpg.avif',
+  overviewImage: '/images/site/2025/07/triad-1.jpg.avif',
   whyImage: '/images/sports/female-athlete-triad-care-2.jpg',
   whyImageAlt: 'Athletes training together',
   overview: { eyebrow: 'The triad', title: 'Three linked concerns.', text: 'The triad is made of low energy availability, changes in the menstrual cycle and low bone density. They affect each other, so we look at all three together.' },

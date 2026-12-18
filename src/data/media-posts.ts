@@ -1,6 +1,6 @@
 // Articles come from https://cynergypt.com/therapist-blogs/ (shortened and written in easy English).
 // To add an article: copy one entry, change the text, and a page is built at /therapist-blogs/<slug>/.
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 export type PostSection = {
   h: string;
@@ -38,7 +38,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-10-15',
     category: 'Sports',
     excerpt: 'Training for a New York City marathon is hard on the body. Learn when to rest at home and when to see a sports physical therapist.',
-    image: U + '2026/10/pexels-clickerhappy-3629-scaled.jpg',
+    image: '/images/site/2026/10/pexels-clickerhappy-3629-scaled.jpg',
     imageAlt: 'Runners training on a city road',
     intro: 'Marathon training in New York City means long runs on hard pavement. Pain is a signal, and pushing through it can lead to a serious injury. Our sports therapists help runners stay active and finish strong.',
     sections: [
@@ -75,7 +75,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-09-30',
     category: 'Hand therapy',
     excerpt: 'Thumb-side wrist pain is common for people who type, code or use their phone all day. Here are the causes and how hand therapy helps.',
-    image: U + '2026/07/untitled-7406823-scaled.jpg',
+    image: '/images/site/2026/07/untitled-7406823-scaled.jpg',
     imageAlt: 'A person with wrist pain while typing',
     sections: [
       {
@@ -120,7 +120,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-09-23',
     category: 'Hand therapy',
     excerpt: 'Spend eight hours a day at a desk? Simple desk changes and hand therapy can stop wrist pain and bring back your workday.',
-    image: U + '2026/07/untitled-7405348-scaled.jpg',
+    image: '/images/site/2026/07/untitled-7405348-scaled.jpg',
     imageAlt: 'A person working at a laptop with good wrist position',
     sections: [
       {
@@ -164,7 +164,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-09-23',
     category: 'Hand therapy',
     excerpt: 'Recovery after hand tendon surgery depends on the right therapy. See what to expect, week by week.',
-    image: U + '2026/07/untitled-7405327-scaled.jpg',
+    image: '/images/site/2026/07/untitled-7405327-scaled.jpg',
     imageAlt: 'Hand therapy and occupational therapy',
     sections: [
       {
@@ -203,7 +203,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-04-03',
     category: 'About Cynergy',
     excerpt: 'Choosing a physical therapy clinic is about skill, results and trust, not just a close address. See what makes our care different.',
-    image: U + '2025/07/TWD-074-1536x1025.jpg.webp',
+    image: '/images/site/2025/07/TWD-074-1536x1025.jpg.webp',
     imageAlt: 'A bright Cynergy treatment room',
     intro: 'People who search for top physical therapy in New York want more than a handy location. City life is hard on the body, and our care is built on precision and a plan made just for you.',
     sections: [
@@ -255,7 +255,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-04-03',
     category: 'Bone health',
     excerpt: 'A strength program made for you can improve bone health and lower the risk of a fracture. Learn how it works.',
-    image: U + '2026/04/18281.jpg',
+    image: '/images/site/2026/04/18281.jpg',
     imageAlt: 'An older adult doing safe strength training with a therapist',
     sections: [
       {
@@ -298,7 +298,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-04-03',
     category: 'Women’s health',
     excerpt: 'Pregnancy changes your body in big ways. See how physical therapy can help before and after your baby arrives.',
-    image: U + '2026/04/33477.jpg',
+    image: '/images/site/2026/04/33477.jpg',
     imageAlt: 'A pregnant woman stretching with her therapist',
     sections: [
       {
@@ -341,7 +341,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-01-23',
     category: 'Balance',
     excerpt: 'Dizziness and vertigo are common. Learn about BPPV and how vestibular therapy can help you feel steady again.',
-    image: U + '2026/01/Why-Am-I-So-Dizzy-e1769163465947.jpg',
+    image: '/images/site/2026/01/Why-Am-I-So-Dizzy-e1769163465947.jpg',
     imageAlt: 'A person holding their head, feeling dizzy',
     intro: 'Dizziness and balance problems are common, especially for busy New Yorkers. Most cases respond well to the right physical therapy.',
     sections: [
@@ -387,7 +387,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2026-01-09',
     category: 'Women’s health',
     excerpt: 'Pelvic pain, bladder leaks and postpartum changes are common and treatable. See how pelvic floor therapy works.',
-    image: U + '2025/07/patient-performing-pelvic-floor-therapy-1.webp',
+    image: '/images/site/2025/07/patient-performing-pelvic-floor-therapy-1.webp',
     imageAlt: 'A patient doing pelvic floor therapy',
     intro: 'Pelvic floor therapy at Cynergy focuses on long-term relief. Common reasons to seek care are pelvic pain, bladder leaks and changes after pregnancy.',
     sections: [
@@ -424,7 +424,7 @@ export const mediaPosts: MediaPost[] = [
     date: '2025-10-31',
     category: 'Sports',
     excerpt: 'Dance medicine helps performers prevent and recover from injuries. Learn what it is and who it helps.',
-    image: U + '2025/07/2149245784-1-e1753254661189.jpg',
+    image: '/images/site/2025/07/2149245784-1-e1753254661189.jpg',
     imageAlt: 'A dancer stretching',
     sections: [
       {

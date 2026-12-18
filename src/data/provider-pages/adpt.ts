@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const adpt: ProviderBio[] = [
   {
     slug: 'alvin-dike', name: 'Alvin Dike', credentials: 'PT, DPT, OCS, CSCS', title: 'Clinical Director, ADPT', locationId: 'adpt',
-    image: U + '2025/07/Alvin-Dike.jpeg-1.avif',
+    image: '/images/site/2025/07/Alvin-Dike.jpeg-1.avif',
     intro: 'Alvin co-leads ADPT by Cynergy. He focuses on manual physical therapy and sports rehab, and on helping athletes return to sport stronger after injury.',
     story: [
       'Alvin began at SUNY Potsdam, where he earned a B.S. in Biology, captained the men’s basketball team and was a Ronald E. McNair Scholar. Through the McNair program he co-authored two publications: one on measuring walking in the community for people with stroke, and one on constraint-induced movement therapy for a young adult with cerebral palsy.',
@@ -20,7 +20,7 @@ export const adpt: ProviderBio[] = [
   },
   {
     slug: 'michael-lazara', name: 'Michael Lazara', credentials: 'PT, DPT, CFSC, C-PS', title: 'Clinical Director, ADPT', locationId: 'adpt',
-    image: U + '2025/07/Michael-scaled.jpg-scaled.webp',
+    image: '/images/site/2025/07/Michael-scaled.jpg-scaled.webp',
     intro: 'Michael co-leads ADPT by Cynergy. He focuses on functional strength training and sports performance, and tailors care to each patient.',
     story: [
       'Michael is a New York State licensed physical therapist who focuses on functional strength training and sports performance. He treats acute injuries, recovery after surgery and long-term overuse problems, with care that fits each patient.',
@@ -35,7 +35,7 @@ export const adpt: ProviderBio[] = [
   },
   {
     slug: 'franceska-mia-mona-regnier-pt-dpt', name: 'Franceska Mia-Mona Règnier', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'adpt',
-    image: U + '2025/07/Franceska-Mia-Mona-Regnier.webp',
+    image: '/images/site/2025/07/Franceska-Mia-Mona-Regnier.webp',
     intro: 'Franceska is a former dancer and college basketball player who helps people who perform in sport and activity with evidence-based care.',
     story: [
       'Franceska has loved movement since she was three. She danced at the Broadway Dance Center in New York until 17, and played high school and college sports. At the University of Southern California she earned a B.S. in Human Biology as a Posse Scholar, played women’s basketball and assisted athletic trainers with several teams. This led her to physical therapy, especially care that supports performance.',
@@ -50,7 +50,7 @@ export const adpt: ProviderBio[] = [
   },
   {
     slug: 'jared-simpson', name: 'Jared Simpson', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'adpt',
-    image: U + '2025/10/headshot-scaled.jpg-scaled.avif',
+    image: '/images/site/2025/10/headshot-scaled.jpg-scaled.avif',
     intro: 'Jared uses his sports background and clinical training to look at how you move, so he can reduce pain and build strength.',
     story: [
       'Jared grew up in Queens. His interest in physical therapy started early, partly because his mother is an occupational therapist and he saw rehab and patient care up close.',
@@ -64,7 +64,7 @@ export const adpt: ProviderBio[] = [
   },
   {
     slug: 'luciano-rua', name: 'Luciano Rua', credentials: 'PT, DPT, CSCS, ATC', title: 'Physical Therapist', locationId: 'adpt',
-    image: U + '2025/07/Luca-Rua.jpg.webp',
+    image: '/images/site/2025/07/Luca-Rua.jpg.webp',
     intro: 'A former gymnast and athletic trainer, Luciano helps athletes recover and return to sport.',
     story: [
       'Luciano began gymnastics at age three and competed for the Chelsea Piers team in New York until he was 15. He later took up strength training and bodybuilding, which he still does.',

@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/pre-and-postnatal-physical-therapy/ (shortened and simplified).
 export const prenatal: Service = {
@@ -13,7 +13,7 @@ export const prenatal: Service = {
   heroTitle: 'Pre and postnatal physical therapy in New York City.',
   seoTitle: 'Pre and Postnatal Physical Therapy in New York City',
   heroText: 'Bringing a new life into the world is a special time, and it can bring new aches and pains. At Cynergy, our prenatal and postnatal programs support you at every stage.',
-  image: U + '2025/07/pregnant-mama-scaled-e1741206007540-1.jpg.avif',
+  image: '/images/site/2025/07/pregnant-mama-scaled-e1741206007540-1.jpg.avif',
   imageAlt: 'A pregnant woman',
   overviewImage: img.cobbleHill,
   whyImage: img.reformer,

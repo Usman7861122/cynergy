@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/2025/07/';
+
 
 // Content comes from https://cynergypt.com/adult-athletic-development/ (shortened and simplified).
 export const executiveEdge: Service = {
@@ -15,7 +15,7 @@ export const executiveEdge: Service = {
   heroText: 'Executive Edge is the premium performance program at ADPT for busy professionals and recreational athletes. It joins physical therapy, injury prevention and coaching in one on one sessions.',
   image: '/images/sports/adult-athletic-development-1.jpg',
   imageAlt: 'One on one performance therapy session',
-  overviewImage: U + 'IMG_4031-1536x2048.jpeg.avif',
+  overviewImage: '/images/site/2025/07/IMG_4031-1536x2048.jpeg.avif',
   whyImage: '/images/sports/adult-athletic-development-2.jpg',
   whyImageAlt: 'Performance training at ADPT by Cynergy',
   overview: { eyebrow: 'What is it?', title: 'A bridge between rehab and performance.', text: 'You work with a licensed Doctor of Physical Therapy who is also a strength and conditioning specialist. Sessions last 60 minutes, one on one.' },

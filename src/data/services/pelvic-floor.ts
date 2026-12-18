@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/what-we-treat/pelvic-floor-health/ (shortened and simplified).
 export const pelvicFloor: Service = {
@@ -11,10 +11,10 @@ export const pelvicFloor: Service = {
   heroTitle: 'Pelvic floor therapy in New York City.',
   seoTitle: 'Pelvic Floor Therapy in New York City',
   heroText: 'Many conditions, including bladder problems, abdominal pain and PCOS, can be linked to the pelvic floor. At Cynergy, our therapists offer pelvic floor physical therapy with care for each person’s needs and comfort.',
-  image: U + '2025/10/891cd628-6c2d-487d-95e8-1be43e04abb2.jpg',
+  image: '/images/site/2025/10/891cd628-6c2d-487d-95e8-1be43e04abb2.jpg',
   imageAlt: 'Pelvic floor health',
-  overviewImage: U + '2025/07/Pelvic-Floor-Connections.png',
-  whyImage: U + '2026/01/DSCF3135-scaled.jpeg',
+  overviewImage: '/images/site/2025/07/Pelvic-Floor-Connections.png',
+  whyImage: '/images/site/2026/01/DSCF3135-scaled.jpeg',
   whyImageAlt: 'A therapist guiding a quad and glute exercise on the Pilates reformer',
   overview: { eyebrow: 'Understanding the pelvic floor', title: 'Muscles that do more than you think.', text: 'The pelvic floor is a group of muscles that support the bladder and bowel. They help with urine control, continence and sexual function. Both men and women can have pelvic floor weakness.' },
   causes: {

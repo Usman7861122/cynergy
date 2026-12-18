@@ -1,7 +1,7 @@
 // Source: https://cynergypt.com/locations/the-wellness-den-by-cynergy/
 import type { LocationDetails } from '../location-details';
 import { img } from '../images';
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 export const wellnessDen: LocationDetails = {
   id: 'wellness-den',
@@ -34,10 +34,10 @@ export const wellnessDen: LocationDetails = {
     { title: 'Rehab to Group Fitness', text: 'A smooth move from therapy into group classes.' },
   ],
   team: [
-    { name: 'Laurence Agénor', credentials: 'PT, DPT, CSCS', role: 'Clinical Director', image: U + '2025/07/Laurence-Agenor-scaled.avif', href: '/biography/laurence-agenor/', bio: 'Leads The Wellness Den team and designed its signature Pilates Reformer and Barre classes.' },
-    { name: 'Natalie Bravo', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: U + '2025/07/Natalie-Bravo.avif', href: '/biography/natalie-bravo/' },
-    { name: 'Sarah Shafir', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/01/00491C46-0636-4BD2-AB21-3CA01985AE26-1-scaled-e1768847244351.jpeg', href: '/biography/sarah-shafir/' },
-    { name: 'Nicole Felder', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/04/Nicole-headshot.png', href: '/biography/nicole-felder/' },
+    { name: 'Laurence Agénor', credentials: 'PT, DPT, CSCS', role: 'Clinical Director', image: '/images/site/2025/07/Laurence-Agenor-scaled.avif', href: '/biography/laurence-agenor/', bio: 'Leads The Wellness Den team and designed its signature Pilates Reformer and Barre classes.' },
+    { name: 'Natalie Bravo', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: '/images/site/2025/07/Natalie-Bravo.avif', href: '/biography/natalie-bravo/' },
+    { name: 'Sarah Shafir', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/01/00491C46-0636-4BD2-AB21-3CA01985AE26-1-scaled-e1768847244351.jpeg', href: '/biography/sarah-shafir/' },
+    { name: 'Nicole Felder', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/04/Nicole-headshot.png', href: '/biography/nicole-felder/' },
   ],
   gallery: [
     { src: img.wellnessDen, alt: 'A Pilates reformer class at The Wellness Den' },

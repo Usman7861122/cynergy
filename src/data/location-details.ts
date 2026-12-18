@@ -7,7 +7,7 @@ import { cobbleHill } from './location-pages/cobble-hill';
 import { adpt } from './location-pages/adpt';
 import { wellnessDen } from './location-pages/wellness-den';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 export type TeamMember = {
   name: string;
@@ -67,20 +67,20 @@ const midtownWest: LocationDetails = {
       { title: 'Pilates Bridge Program', text: 'A bridge from physical therapy back to recreational exercise.', href: '/pilates-midtown-west/' },
     ],
     team: [
-      { name: 'Bridgit Shaefer', credentials: 'PT, DPT', role: 'Clinical Director', image: U + '2026/01/IMG_3793-1-scaled-e1775765968189.jpg', href: '/biography/bridgit-shaefer/', bio: 'Leads the Midtown West team and guides each patient’s care.' },
-      { name: 'Ben Wichman', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/05/Ben-Wichman-e1778257332360.jpg', href: '/biography/ben-wichman/', bio: 'Doctor of Physical Therapy from the University of St. Augustine, with training in outpatient orthopedic and inpatient rehab.' },
-      { name: 'Efrat Marom', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/04/IMG_4074-2-scaled-e1775765825569.jpg', href: '/biography/efrat-marom/', bio: 'Doctor of Physical Therapy from Baylor University. A former student-athlete swimmer who focuses on sports and orthopedic rehab.' },
-      { name: 'Eric Velazquez', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: U + '2026/09/Erics-Headshot-scaled-e1789663850144.jpg', href: '/biography/eric-velazquez/', bio: 'Doctor of Physical Therapy from Columbia University. Focuses on orthopedic rehab, strength and conditioning, running and climbing injuries.' },
-      { name: 'Michaela Magpile', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/08/Screenshot-2026-08-31-at-10.18.08-AM.png', href: '/biography/michaela-magpile/', bio: 'Doctor of Physical Therapy from Columbia University. A dancer who focuses on performing arts medicine, pelvic health and orthopedics.' },
-      { name: 'Zoë Kashin', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/01/s-blob-v1-IMAGE-F_wJFAXg_AI-e1768576441703.png', href: '/biography/zoe-kashin/', bio: 'Doctor of Physical Therapy from Boston University. Her dance and music background shapes how she helps people return to what they love.' },
+      { name: 'Bridgit Shaefer', credentials: 'PT, DPT', role: 'Clinical Director', image: '/images/site/2026/01/IMG_3793-1-scaled-e1775765968189.jpg', href: '/biography/bridgit-shaefer/', bio: 'Leads the Midtown West team and guides each patient’s care.' },
+      { name: 'Ben Wichman', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/05/Ben-Wichman-e1778257332360.jpg', href: '/biography/ben-wichman/', bio: 'Doctor of Physical Therapy from the University of St. Augustine, with training in outpatient orthopedic and inpatient rehab.' },
+      { name: 'Efrat Marom', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/04/IMG_4074-2-scaled-e1775765825569.jpg', href: '/biography/efrat-marom/', bio: 'Doctor of Physical Therapy from Baylor University. A former student-athlete swimmer who focuses on sports and orthopedic rehab.' },
+      { name: 'Eric Velazquez', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: '/images/site/2026/09/Erics-Headshot-scaled-e1789663850144.jpg', href: '/biography/eric-velazquez/', bio: 'Doctor of Physical Therapy from Columbia University. Focuses on orthopedic rehab, strength and conditioning, running and climbing injuries.' },
+      { name: 'Michaela Magpile', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/08/Screenshot-2026-08-31-at-10.18.08-AM.png', href: '/biography/michaela-magpile/', bio: 'Doctor of Physical Therapy from Columbia University. A dancer who focuses on performing arts medicine, pelvic health and orthopedics.' },
+      { name: 'Zoë Kashin', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/01/s-blob-v1-IMAGE-F_wJFAXg_AI-e1768576441703.png', href: '/biography/zoe-kashin/', bio: 'Doctor of Physical Therapy from Boston University. Her dance and music background shapes how she helps people return to what they love.' },
     ],
     gallery: [
-      { src: U + '2025/07/MW1-1030x593-1.jpg.avif', alt: 'Cynergy Midtown West clinic space' },
-      { src: U + '2025/07/MW2-1030x563-1.jpeg.avif', alt: 'Treatment area at Cynergy Midtown West' },
-      { src: U + '2025/07/MW3-1030x687-1.jpg.avif', alt: 'Exercise area at Cynergy Midtown West' },
-      { src: U + '2025/07/MW4-1030x600-1.jpeg.avif', alt: 'Cynergy Midtown West clinic interior' },
-      { src: U + '2025/07/MW5-1030x687-1.jpg.avif', alt: 'Cynergy Midtown West training space' },
-      { src: U + '2025/07/MW6-1030x542-1.jpeg.avif', alt: 'Cynergy Midtown West front area' },
+      { src: '/images/site/2025/07/MW1-1030x593-1.jpg.avif', alt: 'Cynergy Midtown West clinic space' },
+      { src: '/images/site/2025/07/MW2-1030x563-1.jpeg.avif', alt: 'Treatment area at Cynergy Midtown West' },
+      { src: '/images/site/2025/07/MW3-1030x687-1.jpg.avif', alt: 'Exercise area at Cynergy Midtown West' },
+      { src: '/images/site/2025/07/MW4-1030x600-1.jpeg.avif', alt: 'Cynergy Midtown West clinic interior' },
+      { src: '/images/site/2025/07/MW5-1030x687-1.jpg.avif', alt: 'Cynergy Midtown West training space' },
+      { src: '/images/site/2025/07/MW6-1030x542-1.jpeg.avif', alt: 'Cynergy Midtown West front area' },
     ],
     faqs: [
       { q: 'Where is Cynergy Midtown West?', a: 'We are at 119 West 57th Street, Suite 600, New York, NY 10019, on 57th Street between 6th and 7th Avenues.' },

@@ -41,7 +41,7 @@ export const providerBios: ProviderBio[] = [
     credentials: 'PT, DPT, SFMA',
     title: 'Clinical Director',
     locationId: 'chelsea',
-    image: U + '2025/07/Aaron-Lentz.jpeg.avif',
+    image: '/images/site/2025/07/Aaron-Lentz.jpeg.avif',
     intro:
       'Aaron leads our Chelsea clinic. He builds interactive treatment plans that use strengthening, movement training and hands-on care, and he knows the patient side of recovery first-hand.',
     story: [

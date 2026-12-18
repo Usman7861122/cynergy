@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const leadership: ProviderBio[] = [
   {
     slug: 'cynthia-gormezano', name: 'Cynthia Gormezano', credentials: 'PT, MPT', title: 'CEO & Founder',
-    image: U + '2025/07/Cynthia-Gormezano.jpeg-e1750677287203-1.png',
+    image: '/images/site/2025/07/Cynthia-Gormezano.jpeg-e1750677287203-1.png',
     intro: 'Cynthia founded Cynergy and leads a team of physical, hand and pelvic floor therapists who give one on one care.',
     story: [
       'Cynthia began her studies at Hebrew University in Jerusalem, focusing on international policy. Back in New York she earned a B.A. in political science, then turned to physical therapy after finding that her strongest drive was working with people.',

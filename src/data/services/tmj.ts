@@ -1,7 +1,7 @@
 import { img } from '@/data/images';
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 // Content comes from https://cynergypt.com/what-we-treat/temporomandibular-disorder/ (shortened and simplified).
 export const tmj: Service = {
@@ -12,7 +12,7 @@ export const tmj: Service = {
   heroTitle: 'TMJ physical therapy in New York City.',
   seoTitle: 'TMJ Physical Therapy in New York City',
   heroText: 'The jaw joint (TMJ) is a hinge that connects your lower jaw to your skull. When it is not working well, talking, chewing and yawning can hurt. At Cynergy, we help you ease jaw pain and move freely again.',
-  image: U + '2025/07/Jaw-Pain.png.webp',
+  image: '/images/site/2025/07/Jaw-Pain.png.webp',
   imageAlt: 'Jaw pain',
   whyImage: img.cobbleHill,
   whyImageAlt: 'A Cynergy clinic',

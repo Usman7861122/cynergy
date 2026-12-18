@@ -1,6 +1,6 @@
 import type { Service } from './types';
 
-const U = 'https://cynergypt.com/wp-content/uploads/2025/07/';
+
 
 // Content comes from https://cynergypt.com/womens-sports-performance-program/ (shortened and simplified).
 export const womensSports: Service = {
@@ -15,7 +15,7 @@ export const womensSports: Service = {
   heroText: 'Specialized training for the female athlete. Train, recover and improve with licensed health professionals who focus on injury prevention, pelvic floor health and bone strength.',
   image: '/images/sports/womens-sports-performance-program-1.jpg',
   imageAlt: 'A female athlete training',
-  overviewImage: U + 'IMG_8523-1536x2048.jpeg.avif',
+  overviewImage: '/images/site/2025/07/IMG_8523-1536x2048.jpeg.avif',
   whyImage: '/images/sports/womens-sports-performance-program-2.jpg',
   whyImageAlt: 'Women training together',
   overview: { eyebrow: 'A tailored approach', title: 'Women face different risks in sport.', text: 'Our program looks at body mechanics, hormones and muscles and bones, so your training fits you.' },

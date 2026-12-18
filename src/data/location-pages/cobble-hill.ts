@@ -1,7 +1,7 @@
 // Source: https://cynergypt.com/locations/cobble-hill/
 import type { LocationDetails } from '../location-details';
 import { img } from '../images';
-const U = 'https://cynergypt.com/wp-content/uploads/';
+
 
 export const cobbleHill: LocationDetails = {
   id: 'cobble-hill',
@@ -34,20 +34,20 @@ export const cobbleHill: LocationDetails = {
     { title: 'Blood Flow Restriction', text: 'A training method that builds strength with lighter loads, often used after injury or surgery.' },
   ],
   team: [
-    { name: 'Chivonne Henriques', credentials: 'PT, DPT, OCS', role: 'Clinical Director', image: U + '2025/07/Chivonne-Henriques.jpeg-1.avif', href: '/biography/chivonne-henriques/', bio: 'Leads the Cobble Hill team and guides each patient’s care.' },
-    { name: 'Karina Sitchon', credentials: 'PT, DPT', role: 'Assistant Clinical Director', image: U + '2025/10/Karina-S-scaled.jpg-scaled.avif', href: '/biography/karina-sitchon/' },
-    { name: 'Christopher Draggon', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: U + '2026/01/ksksksksksksk-e1769185173176.jpg', href: '/biography/christopher-draggon/' },
-    { name: 'Alyssa Bondi', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/04/IMG_4124-e1776446057923.jpg', href: '/biography/alyssa-bondi/' },
-    { name: 'Annalissa Hartsell', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/05/5bd55b2f-39d9-406c-8a36-40ccb2872445-e1778257040434.webp', href: '/biography/annalissa-hartsell/' },
-    { name: 'Dorothy Dong', credentials: 'PT, DPT', role: 'Physical Therapist', image: U + '2026/08/5.jpg', href: '/biography/dorothy-dong/' },
+    { name: 'Chivonne Henriques', credentials: 'PT, DPT, OCS', role: 'Clinical Director', image: '/images/site/2025/07/Chivonne-Henriques.jpeg-1.avif', href: '/biography/chivonne-henriques/', bio: 'Leads the Cobble Hill team and guides each patient’s care.' },
+    { name: 'Karina Sitchon', credentials: 'PT, DPT', role: 'Assistant Clinical Director', image: '/images/site/2025/10/Karina-S-scaled.jpg-scaled.avif', href: '/biography/karina-sitchon/' },
+    { name: 'Christopher Draggon', credentials: 'PT, DPT, CSCS', role: 'Physical Therapist', image: '/images/site/2026/01/ksksksksksksk-e1769185173176.jpg', href: '/biography/christopher-draggon/' },
+    { name: 'Alyssa Bondi', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/04/IMG_4124-e1776446057923.jpg', href: '/biography/alyssa-bondi/' },
+    { name: 'Annalissa Hartsell', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/05/5bd55b2f-39d9-406c-8a36-40ccb2872445-e1778257040434.webp', href: '/biography/annalissa-hartsell/' },
+    { name: 'Dorothy Dong', credentials: 'PT, DPT', role: 'Physical Therapist', image: '/images/site/2026/08/5.jpg', href: '/biography/dorothy-dong/' },
   ],
   gallery: [
-    { src: U + '2026/06/Cobble-Hill_2026-2-scaled.jpg', alt: 'Cynergy Cobble Hill clinic space' },
-    { src: U + '2026/06/Cobble-Hill_2026-scaled.jpg', alt: 'Treatment area at Cynergy Cobble Hill' },
-    { src: U + '2026/06/Cobble-Hill_2026-3-scaled.jpg', alt: 'Cynergy Cobble Hill clinic interior' },
-    { src: U + '2026/06/Cobble-Hill_2026-4-scaled.jpg', alt: 'Exercise area at Cynergy Cobble Hill' },
-    { src: U + '2026/06/Cobble-Hill_2026-5-scaled.jpg', alt: 'Training space at Cynergy Cobble Hill' },
-    { src: U + '2026/06/Cobble-Hill_2026-8-scaled.jpg', alt: 'Cynergy Cobble Hill front area' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-2-scaled.jpg', alt: 'Cynergy Cobble Hill clinic space' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-scaled.jpg', alt: 'Treatment area at Cynergy Cobble Hill' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-3-scaled.jpg', alt: 'Cynergy Cobble Hill clinic interior' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-4-scaled.jpg', alt: 'Exercise area at Cynergy Cobble Hill' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-5-scaled.jpg', alt: 'Training space at Cynergy Cobble Hill' },
+    { src: '/images/site/2026/06/Cobble-Hill_2026-8-scaled.jpg', alt: 'Cynergy Cobble Hill front area' },
   ],
   faqs: [
     { q: 'Where is Cynergy Cobble Hill?', a: 'We are at 166 Smith Street, Brooklyn, NY 11201. It is a short walk from the Bergen Street F/G station.' },

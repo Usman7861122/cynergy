@@ -5,7 +5,7 @@ const up = (...f: string[]) => f.map((x) => U + x);
 export const cobbleHill: ProviderBio[] = [
   {
     slug: 'chivonne-henriques', name: 'Chivonne Henriques', credentials: 'PT, DPT, OCS', title: 'Clinical Director', locationId: 'cobble-hill',
-    image: U + '2025/07/Chivonne-Henriques.jpeg-1.avif',
+    image: '/images/site/2025/07/Chivonne-Henriques.jpeg-1.avif',
     intro: 'Chivonne leads our Cobble Hill clinic. She is a board-certified orthopedic clinical specialist who works with athletes and performers.',
     story: [
       'Chivonne first became interested in the human body while studying Exercise Science at Rutgers. She earned her Doctor of Physical Therapy at SUNY Downstate Medical Center, where she did research, community service and public workshops on the value of physical activity, and she received a leadership award at graduation.',
@@ -20,7 +20,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'karina-sitchon', name: 'Karina Sitchon', credentials: 'PT, DPT', title: 'Assistant Clinical Director', locationId: 'cobble-hill',
-    image: U + '2025/10/Karina-S-scaled.jpg-scaled.avif',
+    image: '/images/site/2025/10/Karina-S-scaled.jpg-scaled.avif',
     intro: 'Karina treats orthopedic and sports injuries and pelvic floor concerns, and supports women’s health at every stage of life.',
     story: [
       'Karina is a New York State licensed physical therapist. Since finishing her doctorate she has practiced in orthopedics, with a focus on sports injuries and pelvic floor physical therapy.',
@@ -35,7 +35,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'christopher-draggon', name: 'Christopher Draggon', credentials: 'PT, DPT, CSCS', title: 'Physical Therapist', locationId: 'cobble-hill',
-    image: U + '2026/01/ksksksksksksk-e1769185173176.jpg',
+    image: '/images/site/2026/01/ksksksksksksk-e1769185173176.jpg',
     intro: 'Christopher blends manual therapy, strength and conditioning and individual exercise in goal-focused, patient-centered care.',
     story: [
       'Christopher is a New York State licensed physical therapist raised in Queens. His interest in community health began during his undergraduate studies at the University at Buffalo.',
@@ -50,7 +50,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'alyssa-bondi', name: 'Alyssa Bondi', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'cobble-hill',
-    image: U + '2026/04/IMG_4124-e1776446057923.jpg',
+    image: '/images/site/2026/04/IMG_4124-e1776446057923.jpg',
     intro: 'A former college athlete, Alyssa helps people return to the activities they care about most and supports long-term health and mobility.',
     story: [
       'Alyssa is a physical therapist licensed in New York State. She competed in college athletics, which built her interest in movement, performance and injury prevention.',
@@ -65,7 +65,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'annalissa-hartsell', name: 'Annalissa Hartsell', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'cobble-hill',
-    image: U + '2026/05/5bd55b2f-39d9-406c-8a36-40ccb2872445-e1778257040434.webp',
+    image: '/images/site/2026/05/5bd55b2f-39d9-406c-8a36-40ccb2872445-e1778257040434.webp',
     intro: 'A former professional dancer, Annalissa enjoys working with dancers, performing artists and young athletes.',
     story: [
       'Annalissa earned her Doctorate in Physical Therapy at the University of Washington in Seattle. She grew up in Kauai, Hawaii, attended Northwestern University and spent several years in Chicago before moving to the East Coast.',
@@ -79,7 +79,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'dorothy-dong', name: 'Dorothy Dong', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'cobble-hill',
-    image: U + '2026/08/5.jpg',
+    image: '/images/site/2026/08/5.jpg',
     intro: 'Dorothy focuses on orthopedics at Cobble Hill, especially athletes, dancers, performing artists and runners. She speaks English and Mandarin.',
     story: [
       'Dorothy is a physical therapist licensed in New York State who grew up in California. She earned her Doctor of Physical Therapy at Columbia University, where she completed an advanced orthopedics track, and a bachelor’s degree in Biological Sciences from UC Irvine.',
@@ -94,7 +94,7 @@ export const cobbleHill: ProviderBio[] = [
   },
   {
     slug: 'nacier-rodriguez', name: 'Nacier Rodriguez-Gomez', credentials: 'PT, DPT', title: 'Physical Therapist', locationId: 'cobble-hill',
-    image: U + '2026/10/IMG_4358-scaled-e1792082047638.jpg',
+    image: '/images/site/2026/10/IMG_4358-scaled-e1792082047638.jpg',
     intro: 'A Brooklyn native, Nacier knows rehab from the patient side and helps people rebuild confidence in their movement.',
     story: [
       'Nacier is a physical therapist licensed in New York State and a Brooklyn native. He completed a bachelor’s in exercise science at Brooklyn College, then earned his Doctor of Physical Therapy from Hunter College in May 2026.',
