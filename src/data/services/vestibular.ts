@@ -11,7 +11,7 @@ export const vestibular: Service = {
   heroTitle: 'Vestibular rehabilitation therapy in New York City.',
   seoTitle: 'Vestibular Rehabilitation Therapy in New York City',
   heroText: 'Vestibular problems are common and can affect every part of daily life. At Cynergy, vestibular rehabilitation therapy can reduce or even clear symptoms like vertigo, dizziness and poor balance.',
-  image: img.neuro,
+  image: img.vestibular,
   imageAlt: 'Vestibular rehabilitation therapy',
   whyImage: img.wellnessDen,
   whyImageAlt: 'The Wellness Den by Cynergy',

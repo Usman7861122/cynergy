@@ -15,6 +15,7 @@ export const img = {
   pilatesStudio: '/images/site/2025/07/TWD-057-1024x683-1.jpg.avif',
   cobbleHill: '/images/site/2025/07/Cobble-Hill-01-scaled.jpg-scaled.webp',
   sports: '/images/site/2025/08/sports.jpg',
+  vestibular: '/images/site/2025/10/pexels-olly-3768582-scaled.jpg',
   footAnkle: '/images/site/2025/09/shutterstock_2624256823.jpg',
   wide: '/images/site/2025/07/shutterstock_267218051-1536x952.jpg.avif',
 
