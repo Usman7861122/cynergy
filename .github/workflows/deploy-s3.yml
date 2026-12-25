@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       BUCKET: cynergy-website
+      CF_ID: ${{ secrets.AWS_CLOUDFRONT_ID }}
     steps:
       - uses: actions/checkout@v4
 
@@ -49,5 +50,5 @@ jobs:
 
       # Optional: only runs if you add the secret AWS_CLOUDFRONT_ID.
       - name: Clear CloudFront cache
-        if: ${{ secrets.AWS_CLOUDFRONT_ID != '' }}
-        run: aws cloudfront create-invalidation --distribution-id "${{ secrets.AWS_CLOUDFRONT_ID }}" --paths "/*"
+        if: ${{ env.CF_ID != '' }}
+        run: aws cloudfront create-invalidation --distribution-id "$CF_ID" --paths "/*"
