@@ -1,8 +1,19 @@
-import { useState, type SyntheticEvent } from 'react';
+import { useRef, useState, type SyntheticEvent } from 'react';
 
-// Both forms (Contact and Careers) use this component.
-// Set PUBLIC_FORM_ENDPOINT in Vercel (for example a Formspree URL) so submissions reach the clinic.
-const ENDPOINT = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) ?? '';
+// The Contact, Careers and Appointment forms use this component.
+// They post JSON to an AWS Lambda (see /lambda/form-handler) that emails the team through Amazon SES.
+// PUBLIC_FORM_ENDPOINT can override the address (for tests).
+const DEFAULT_ENDPOINT = 'https://xcozof7pbevj4oyoc5gjzqphle0ktdvz.lambda-url.us-east-1.on.aws/';
+const ENDPOINT = (import.meta.env.PUBLIC_FORM_ENDPOINT as string | undefined) || DEFAULT_ENDPOINT;
+const MAX_RESUME = 4 * 1024 * 1024;
+
+const readBase64 = (file: File) =>
+  new Promise<string>((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = () => resolve(String(r.result).split(',')[1] ?? '');
+    r.onerror = () => reject(r.error);
+    r.readAsDataURL(file);
+  });
 
 type Props = {
   kind: 'contact' | 'careers' | 'appointment';
@@ -23,25 +34,39 @@ export default function SiteForm({ kind, positions = [], locations = [], default
   const careers = kind === 'careers';
   const appt = kind === 'appointment';
   const [source, setSource] = useState('');
+  const startedAt = useRef(Date.now());
   const needsReferral = source === 'Doctor Referral' || source === 'Friend';
 
   async function onSubmit(e: SyntheticEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const data = new FormData(form);
-    if (data.get('company_website')) return; // spam trap
-    data.append('_subject', careers ? 'Cynergy job application' : appt ? 'Cynergy appointment request' : 'Cynergy website message');
-    if (!ENDPOINT) {
-      setState('error');
-      setMsg('This form is not connected yet. Please call (212) 974-7252 and we will help you.');
+    // Spam trap: real people never see this field. Bots get a fake "thank you".
+    if (data.get('company_website')) {
+      setState('done');
       return;
     }
     setState('sending');
     try {
-      const res = await fetch(ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const payload: Record<string, unknown> = { kind, elapsed_ms: Date.now() - startedAt.current };
+      data.forEach((v, k) => {
+        if (typeof v === 'string') payload[k] = v;
+      });
+      if (careers) {
+        const file = data.get('resume');
+        if (!(file instanceof File) || !file.size) throw new Error('no_resume');
+        if (file.size > MAX_RESUME) {
+          setState('error');
+          setMsg('Your resume is too large. Please upload a file under 4 MB.');
+          return;
+        }
+        payload.resume = { name: file.name, data: await readBase64(file) };
+      }
+      const res = await fetch(ENDPOINT, { method: 'POST', body: JSON.stringify(payload), headers: { 'Content-Type': 'application/json' } });
       if (!res.ok) throw new Error('bad status');
       setState('done');
       form.reset();
+      setSource('');
     } catch {
       setState('error');
       setMsg('Sorry, something went wrong. Please try again or call (212) 974-7252.');
@@ -53,7 +78,7 @@ export default function SiteForm({ kind, positions = [], locations = [], default
       <div role="status" className="rounded-xl border border-pine-900/15 bg-sage-100 p-8">
         <p className="font-serif text-2xl text-pine-950">{careers ? 'Thank you for applying.' : appt ? 'Thank you. We got your request.' : 'Thank you. We got your message.'}</p>
         <p className="mt-3 text-ink/80">{careers ? 'Our team will read your application and contact you soon.' : appt ? 'A patient liaison will call or email you soon to find a time. For urgent needs, please call (212) 974-7252.' : 'A member of our team will reply as soon as we can. For urgent needs, please call (212) 974-7252.'}</p>
-        <button type="button" onClick={() => setState('idle')} className="btn btn-outline mt-6">Send another</button>
+        <button type="button" onClick={() => { startedAt.current = Date.now(); setState('idle'); }} className="btn btn-outline mt-6">Send another</button>
       </div>
     );
   }
