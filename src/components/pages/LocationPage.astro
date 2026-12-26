@@ -24,9 +24,24 @@ const director = d.team[0];
 const team = d.team.slice(1);
 const stories = storiesFor(loc.id);
 const others = locations.filter((l) => l.id !== loc.id);
+const streetAddress = loc.line1;
+const [cityName, rest = ''] = loc.city.split(', ');
+const [region, postalCode] = rest.split(' ');
+const clinicSchema = {
+  '@type': ['MedicalClinic', 'PhysicalTherapy'] as string[],
+  '@id': `https://cynergypt.com${loc.href}#clinic`,
+  name: `Cynergy ${loc.name}`,
+  url: `https://cynergypt.com${loc.href}`,
+  telephone: `+1${loc.phone.replace(/\D/g, '')}`,
+  medicalSpecialty: 'PhysicalTherapy',
+  parentOrganization: { '@id': 'https://cynergypt.com/#organization' },
+  address: { '@type': 'PostalAddress', streetAddress, addressLocality: cityName, addressRegion: region, postalCode, addressCountry: 'US' },
+  hasMap: directionsHref(loc),
+};
 ---
 
 <BaseLayout
+  schema={[clinicSchema]}
   title={`${loc.name} Physical Therapy, New York | Cynergy`}
   description={`Cynergy ${loc.name} at ${loc.line1}, ${loc.city}. One on one physical therapy, the services we offer here and the providers you will meet.`}
 >

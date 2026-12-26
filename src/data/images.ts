@@ -16,7 +16,7 @@ export const img = {
   cobbleHill: '/images/site/2025/07/Cobble-Hill-01-scaled.jpg-scaled.webp',
   sports: '/images/site/2025/08/sports.jpg',
   vestibular: '/images/site/2025/10/pexels-olly-3768582-scaled.jpg',
-  tmj: 'https://cynergypt.com/wp-content/uploads/2025/07/TMJ-Physical-Therapy.webp',
+  tmj: '/images/site/2025/07/TMJ-Physical-Therapy.webp',
   footAnkle: '/images/site/2025/09/shutterstock_2624256823.jpg',
   wide: '/images/site/2025/07/shutterstock_267218051-1536x952.jpg.avif',
 

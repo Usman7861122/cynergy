@@ -26,6 +26,13 @@ const facts = [
   { label: 'Phone', value: home.phone, sub: 'Call to book a visit', href: telHref(home) },
   { label: 'Credentials', value: bio.credentials, sub: bio.title },
 ];
+const personSchema = {
+  '@type': 'Person',
+  name: bio.name,
+  jobTitle: bio.title,
+  worksFor: { '@id': 'https://cynergypt.com/#organization' },
+  ...(loc ? { workLocation: { '@type': 'Place', name: `Cynergy ${loc.name}`, address: `${loc.line1}, ${loc.city}` } } : {}),
+};
 const cards = [
   { title: 'Education', items: bio.education },
   { title: 'Certifications', items: bio.certifications },
@@ -34,6 +41,8 @@ const cards = [
 ---
 
 <BaseLayout
+  ogType="profile"
+  schema={[personSchema]}
   title={`${bio.name}, ${bio.credentials} | ${loc ? `${loc.name} Physical Therapist` : bio.title} | Cynergy`}
   description={`${bio.name} is the ${bio.title} at Cynergy${loc ? ` ${loc.name}` : ''}. Read ${first}’s story, training and areas of focus.`}
 >

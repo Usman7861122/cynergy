@@ -4,12 +4,18 @@ import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
-  site: 'https://example.com', // TODO: change to real domain
+  site: 'https://cynergypt.com',
   redirects: {
     '/back-pain': '/what-we-treat/back-pain/',
     '/testimonials': '/patient-testimonials/',
   },
-  integrations: [react(), sitemap()],
+  integrations: [
+    react(),
+    sitemap({
+      // Pages that should not be found in Google.
+      filter: (page) => !/\/(home-2|404)\/?$/.test(page),
+    }),
+  ],
   vite: {
     plugins: [tailwindcss()],
   },

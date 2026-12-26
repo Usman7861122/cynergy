@@ -9,12 +9,53 @@ interface Props {
   title: string;
   description?: string;
   transparentHeader?: boolean;
+  /** Social share image (path or full URL). */
+  image?: string;
+  /** Keep this page out of Google. */
+  noindex?: boolean;
+  ogType?: 'website' | 'article' | 'profile';
+  /** Extra JSON-LD (schema.org) objects for this page. */
+  schema?: Record<string, unknown>[];
 }
 const {
   title,
   description = 'Personalised, cutting-edge physical and occupational therapy, Pilates and performance care in New York City.',
   transparentHeader = false,
+  image = '/images/og-default.png',
+  noindex = false,
+  ogType = 'website',
+  schema = [],
 } = Astro.props;
+
+const SITE = 'https://cynergypt.com';
+const pathname = Astro.url.pathname;
+const canonical = new URL(pathname.endsWith('/') || /\.[a-z0-9]+$/i.test(pathname) ? pathname : pathname + '/', SITE).href;
+const ogImage = new URL(image, SITE).href;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'MedicalOrganization',
+      '@id': `${SITE}/#organization`,
+      name: 'Cynergy Physical Therapy',
+      alternateName: 'Cynergy Physical and Occupational Therapy',
+      url: `${SITE}/`,
+      logo: `${SITE}/images/cynergy-badge.png`,
+      image: ogImage,
+      medicalSpecialty: 'PhysicalTherapy',
+      areaServed: { '@type': 'City', name: 'New York' },
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE}/#website`,
+      url: `${SITE}/`,
+      name: 'Cynergy Physical Therapy',
+      publisher: { '@id': `${SITE}/#organization` },
+      inLanguage: 'en-US',
+    },
+  ],
+};
 ---
 
 <!doctype html>
@@ -29,6 +70,21 @@ const {
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://cynergypt.com" crossorigin />
     <title>{title}</title>
+    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
+    <meta property="og:site_name" content="Cynergy Physical Therapy" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={ogImage} />
+    <script type="application/ld+json" set:html={JSON.stringify(orgSchema)} />
+    {schema.map((o) => <script type="application/ld+json" set:html={JSON.stringify({ '@context': 'https://schema.org', ...o })} />)}
     <script is:inline>
       document.documentElement.classList.add('js');
     </script>
