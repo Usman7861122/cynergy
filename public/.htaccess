@@ -1,0 +1,11 @@
+# Real 301 redirects for old addresses (SEO audit, item 8).
+# Works when the server allows .htaccess files (AllowOverride).
+<IfModule mod_alias.c>
+RedirectMatch 301 ^/providers/?$ /provider/
+RedirectMatch 301 ^/contact/?$ /contact-us/
+RedirectMatch 301 ^/schedule-an-appointment/?$ /appointment/
+RedirectMatch 301 ^/contact-us/chelsea/?$ /locations/chelsea/
+RedirectMatch 301 ^/locations/midtown(\xe2\x80\x93|%E2%80%93)east/?$ /locations/midtown-east/
+RedirectMatch 301 ^/locations/midtown(\xe2\x80\x93|%E2%80%93)west/?$ /locations/midtown-west/
+RedirectMatch 301 ^/sports-performance/?$ /sports-performance-training/
+</IfModule>
