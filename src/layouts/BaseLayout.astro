@@ -11,6 +11,8 @@ interface Props {
   transparentHeader?: boolean;
   /** Social share image (path or full URL). */
   image?: string;
+  /** Image to preload (the main picture at the top of the page). */
+  preload?: string;
   /** Keep this page out of Google. */
   noindex?: boolean;
   ogType?: 'website' | 'article' | 'profile';
@@ -18,14 +20,67 @@ interface Props {
   schema?: Record<string, unknown>[];
 }
 const {
-  title,
-  description = 'Personalised, cutting-edge physical and occupational therapy, Pilates and performance care in New York City.',
+  title: rawTitle,
+  description: rawDescription = 'Personalised, cutting-edge physical and occupational therapy, Pilates and performance care in New York City.',
   transparentHeader = false,
   image = '/images/og-default.png',
   noindex = false,
   ogType = 'website',
   schema = [],
+  preload,
 } = Astro.props;
+
+// ---- Search result text: titles up to 60 characters, descriptions 110 to 160 ----
+const BRAND = 'Cynergy PT';
+const shortenSteps: [RegExp, string][] = [
+  [/\bNew York City\b/g, 'NYC'],
+  [/\bNew York\b/g, 'NYC'],
+  [/ Physical Therapist\b/g, ' PT'],
+  [/\bPhysical and Occupational Therapy\b/g, 'PT & OT'],
+  [/\bPhysical Therapy\b/gi, 'PT'],
+];
+function makeTitle(t: string): string {
+  const name = t.replace(/\s*\|\s*Cynergy( Physical Therapy)?\s*$/i, '').trim();
+  const home = /^Cynergy Physical Therapy \|/.test(t); // home page keeps its own brand text
+  const fit = (n: string) => (home ? n : n.length + BRAND.length + 3 <= 60 ? `${n} | ${BRAND}` : n.length <= 60 ? n : '');
+  let n = name;
+  let out = home ? t : fit(n);
+  for (const [re, to] of shortenSteps) {
+    if (out && out.length <= 60) break;
+    n = n.replace(re, to);
+    out = fit(n);
+  }
+  if (!out || out.length > 60) {
+    const cut = n.slice(0, 60);
+    out = cut.slice(0, Math.max(cut.lastIndexOf(' '), 30)).replace(/[\s,:;|(-]+$/, '');
+  }
+  return out;
+}
+function makeDescription(d: string): string {
+  let s = d.replace(/\s+/g, ' ').trim();
+  if (s.length > 160) {
+    const upTo = s.slice(0, 160);
+    const stop = Math.max(upTo.lastIndexOf('. '), upTo.lastIndexOf('! '), upTo.lastIndexOf('? '));
+    if (stop >= 109) s = s.slice(0, stop + 1);
+    else {
+      const cut = s.slice(0, 157);
+      s = cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:–-]+$/, '') + '…';
+    }
+  }
+  if (s.length < 110) {
+    const legal = /privacy|cookies|terms/i.test(s);
+    const tails = legal
+      ? ['Read the full text on the Cynergy Physical Therapy website.']
+      : ['Book a visit at Cynergy Physical Therapy in New York City.', 'Call or book online today.'];
+    for (const t of tails) {
+      if (s.length >= 110) break;
+      if (s.length + 1 + t.length <= 160) s = `${s} ${t}`;
+    }
+  }
+  return s;
+}
+const title = makeTitle(rawTitle);
+const description = makeDescription(rawDescription);
 
 const SITE = 'https://cynergypt.com';
 const pathname = Astro.url.pathname;
@@ -71,6 +126,7 @@ const orgSchema = {
     <link rel="preconnect" href="https://cynergypt.com" crossorigin />
     <title>{title}</title>
     <link rel="canonical" href={canonical} />
+    {preload && <link rel="preload" as="image" href={preload} fetchpriority="high" />}
     {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
     <meta property="og:site_name" content="Cynergy Physical Therapy" />
     <meta property="og:locale" content="en_US" />

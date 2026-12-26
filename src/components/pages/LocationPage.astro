@@ -43,7 +43,7 @@ const clinicSchema = {
 <BaseLayout
   schema={[clinicSchema]}
   title={`${loc.name} Physical Therapy, New York | Cynergy`}
-  description={`Cynergy ${loc.name} at ${loc.line1}, ${loc.city}. One on one physical therapy, the services we offer here and the providers you will meet.`}
+  description={`${/cynergy/i.test(loc.name) ? loc.name : `Cynergy ${loc.name}`} at ${loc.line1}, ${loc.city}. One on one physical therapy, services and providers at this clinic.`}
 >
   <PageHero
     eyebrow={d.eyebrow}

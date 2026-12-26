@@ -19,9 +19,20 @@ const loc = locations.find((l) => l.id === post.locationId);
 const more = mediaPosts.filter((p) => p.slug !== post.slug).slice(0, 3);
 const phoneHref = loc ? `tel:+1${loc.phone.replace(/\D/g, '')}` : 'tel:+12129747252';
 const phoneLabel = loc ? loc.phone : '(212) 974-7252';
+const blogSchema = {
+  '@type': 'BlogPosting',
+  headline: post.title.slice(0, 110),
+  description: post.excerpt,
+  datePublished: post.date,
+  dateModified: post.date,
+  image: post.image.startsWith('http') ? post.image : `https://cynergypt.com${post.image}`,
+  mainEntityOfPage: `https://cynergypt.com${postHref(post)}`,
+  author: { '@type': 'Organization', name: 'Cynergy Physical Therapy', '@id': 'https://cynergypt.com/#organization' },
+  publisher: { '@id': 'https://cynergypt.com/#organization' },
+};
 ---
 
-<BaseLayout title={`${post.title} | Cynergy Physical Therapy`} description={post.excerpt}>
+<BaseLayout title={post.short} description={post.excerpt} ogType="article" image={post.image} schema={[blogSchema]}>
   <PageHero
     eyebrow={`${post.category} · ${formatDate(post.date)}`}
     title={post.short}

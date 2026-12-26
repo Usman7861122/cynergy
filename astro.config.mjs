@@ -13,7 +13,7 @@ export default defineConfig({
     react(),
     sitemap({
       // Pages that should not be found in Google.
-      filter: (page) => !/\/(home-2|404)\/?$/.test(page),
+      filter: (page) => !/\/(home-2|404)\/?$/.test(page) && !/\/therapist-blogs\/?$/.test(page),
     }),
   ],
   vite: {
